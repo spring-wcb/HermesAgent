@@ -1,0 +1,21 @@
+# 默认模型：硅基流动 OpenAI 兼容端点
+# - key 从环境变量 OPENAI_API_KEY 读取（不写入此文件）
+# - base_url 使用硅基流动的 OpenAI 兼容 API
+model:
+  provider: custom:siliconflow
+  default: Qwen/Qwen3-32B
+  base_url: https://api.siliconflow.cn/v1
+
+providers:
+  siliconflow:
+    name: SiliconFlow
+    base_url: https://api.siliconflow.cn/v1
+    key_env: OPENAI_API_KEY
+    default_model: Qwen/Qwen3-32B
+    transport: chat_completions
+
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
